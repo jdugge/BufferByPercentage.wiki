@@ -4,6 +4,7 @@ The Buffer by Percentage plugin has been used in a couple of scientific articles
 * Chan, K. K. Y., Ren, Z., Liu, Y., Song, H., Bai, Y., & Xu, B. (2025). Land Cover Change and Fragmentation Within China’s Ramsar Sites. Remote Sensing, 17(5), 896.
 * Xu, S., Meng, Z., & Yang, Y. (2025). Analyzing the effectiveness of China's national protected areas at resisting cropland expansion pressure. Applied Geography, 177, 103568.
 * Pereira, H. D., Nonato, J. V. A., Duarte, R. C. R. M., Gerhardt, I. R., Dante, R. A., Arruda, P., & Yassitepe, J. E. D. C. T. (2025). Temporal field phenomics of transgenic maize events subjected to drought stress: Cross‐validation scenarios and machine learning models. The Plant Phenome Journal, 8(1), e70015.
+* Tzampoglou, P., Loukidis, D., Karalis, K., Valari, E., Anastasiades, A., & Tsangaratos, P. Leveraging Artificial Intelligence and Digital Elevation Models for Active and Inactive Landslide Detection. Available at SSRN 4922217.
 * Meng, Z., Dong, J., Ellis, E.C. et al. (2023). Post-2020 biodiversity framework challenged by cropland expansion in protected areas. Nat Sustain 6, 758–768 (2023).
 * Bai, Y., &  Li, Y. (2022). Political tournaments and regional growth-enhancing policies: Evidence from Chinese prefectures. Journal of Regional Science, 62, 1358–1385.
 * Ronan, M., Majid, I., Branko, H., Jahan, K., & Wagner, H. H. (2020). Conceptual framework and uncertainty analysis for large-scale, species-agnostic modelling of landscape connectivity across Alberta, Canada. Scientific Reports (Nature Publisher Group), 10(1).
